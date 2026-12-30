@@ -100,7 +100,7 @@ Project Type: Web-Based Application
 Frontend: HTML, CSS, JavaScript
 Backend: PHP
 Database: MySQL
-
+---
 ---
 Plantora – Bringing Nature Closer to You! 🌿
 
