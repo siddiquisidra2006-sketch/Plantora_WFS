@@ -104,3 +104,25 @@ Database: MySQL
 ---
 Plantora – Bringing Nature Closer to You! 🌿
 
+📸 Project Screenshots
+
+ Screenshot 1
+![Plantora Screenshot 1](screenshots/Screenshot%202026-12-30%20133640.png)
+
+ Screenshot 2
+![Plantora Screenshot 2](screenshots/Screenshot%202026-12-30%20134158.png)
+
+ Screenshot 3
+![Plantora Screenshot 3](screenshots/Screenshot%202026-12-30%20134242.png)
+
+ Screenshot 4
+![Plantora Screenshot 4](screenshots/Screenshot%202026-12-30%20134346.png)
+
+ Screenshot 5
+![Plantora Screenshot 5](screenshots/Screenshot%202026-12-30%20134429.png)
+
+ Screenshot 6
+![Plantora Screenshot 6](screenshots/Screenshot%202026-12-30%20134540.png)
+
+ Screenshot 7
+![Plantora Screenshot 7](screenshots/Screenshot%202026-12-30%20134650.png)
