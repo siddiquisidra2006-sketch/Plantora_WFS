@@ -102,5 +102,5 @@ Backend: PHP
 Database: MySQL
 
 ---
+Plantora – Bringing Nature Closer to You! 🌿
 
-**Plantora – Bringing Nature Closer to You! 🌿**
